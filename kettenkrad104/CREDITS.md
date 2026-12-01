@@ -6,3 +6,5 @@
   (Starfall loads URL textures into 1024 render targets), AO baked into the albedo, normal map green flipped.
 - **Sounds** - reused from this repo: engine loops/start/stop/horn/shift from goldwing/sounds (six-cylinder
   recordings, credits in goldwing/CREDITS.md), track roll from tiger/sounds.
+- **kk104_lo.obj / kk104_link_lo.obj** - the same model decimated in Blender for Starfall (61k -> 17k triangles,
+  track link 520 -> 90) so it builds within other players' CPU budget.
