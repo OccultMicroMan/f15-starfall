@@ -4,9 +4,10 @@
 **Chevrolet Impala 1965** (c) Tomasz Rozkosz (squir.com), via 3dexport. It was decimated and split into parts for the Starfall chip.
 
 ## Sounds (copied from ../humvee/sounds, all CC0; road.mp3 and grind.mp3 are synthesized)
-- **v8c_idle.ogg** (899 rpm) - DR0000_0011DynoRunUp1250HPChevV8engine.mp3 by Ears68 - https://freesound.org/people/Ears68/sounds/177185/ - CC0
-- **v8c_low.ogg** (2251 rpm) - Muscle car sounds.mp3 by Superhollyward - https://freesound.org/people/Superhollyward/sounds/332636/ - CC0
-- **v8c_mid.ogg** (3708 rpm), **v8c_high.ogg** (4790 rpm) - DynomometerPulls-1700HP-DR0000_0073-cutNamplified.mp3 by Ears68 - https://freesound.org/people/Ears68/sounds/213665/ - CC0
+- **v8d_idle.ogg** - Classic Car Idle (Oldsmobile 350 Rocket V8) by jackthemurray - https://freesound.org/people/jackthemurray/sounds/348430/ - CC0
+- **v8d_low.ogg, v8d_mid.ogg, v8d_high.ogg** - Rough Idle V8 HotRod Startup Idle and Burnout by Ears68 - https://freesound.org/people/Ears68/sounds/213976/ - CC0
+  (cut into loops from the freesound preview MP3s, pitch held steady, loudness evened; mid is the high take at half speed)
+- The older v8c_*.ogg loops are no longer used by the chip.
 - **starter.mp3** - FORD LTL 9000_engine start and idle.wav by YellowJacketStudios - https://freesound.org/people/YellowJacketStudios/sounds/435656/ - CC0
 - **horn.mp3** - Car_horn_long.wav by deleted_user_2104797 - https://freesound.org/people/deleted_user_2104797/sounds/164627/ - CC0
 - **door_open.mp3** - opening_Car_door.wav by rnl - https://freesound.org/people/rnl/sounds/335102/ - CC0
